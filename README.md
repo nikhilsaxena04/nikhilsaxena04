@@ -23,7 +23,9 @@
 
 ---
 
+<div align="center">
 ### 🌍 Open Source Contributions
+</div>
  
 <h3 align="center"><a href="https://github.com/Graphify-Labs/graphify">Graphify</a> (156K+ ⭐, 8M+ Downloads PyPi, YC S26)</h3>
 <p align="center"><i>Python, tree-sitter, ASTs</i></p>
@@ -42,7 +44,9 @@
 
 ---
 
+<div align="center">
 ### 🚀 Featured Projects
+</div>
 
 <h3 align="center"><a href="https://github.com/nikhilsaxena04/OmniRoute-Multi-Provider-LLM-Gateway">🔀 OmniRoute: Multi-Provider LLM Gateway</a></h3>
 <p align="center"><i>Production-grade AI gateway — born from the Sep 3 Azure outage that killed ChatGPT, Claude & Grok at once</i></p>
@@ -79,7 +83,9 @@
 
 ---
 
+<div align="center">
 ### 📫 Let's Connect!
+</div>
 
 <p align="center">
   <a href="https://linkedin.com/in/nikhil-saxena-codes"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
