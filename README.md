@@ -24,7 +24,7 @@
 ---
 
 <div align="center">
-### 🌍 Open Source Contributions
+🌍 Open Source Contributions
 </div>
  
 <h3 align="center"><a href="https://github.com/Graphify-Labs/graphify">Graphify</a> (156K+ ⭐, 8M+ Downloads PyPi, YC S26)</h3>
@@ -45,7 +45,7 @@
 ---
 
 <div align="center">
-### 🚀 Featured Projects
+🚀 Featured Projects
 </div>
 
 <h3 align="center"><a href="https://github.com/nikhilsaxena04/OmniRoute-Multi-Provider-LLM-Gateway">🔀 OmniRoute: Multi-Provider LLM Gateway</a></h3>
@@ -84,7 +84,7 @@
 ---
 
 <div align="center">
-### 📫 Let's Connect!
+📫 Let's Connect!
 </div>
 
 <p align="center">
