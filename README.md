@@ -49,12 +49,12 @@
 </div>
 
 <h3 align="center"><a href="https://github.com/nikhilsaxena04/OmniRoute-Multi-Provider-LLM-Gateway">🔀 OmniRoute: Multi-Provider LLM Gateway</a></h3>
-<p align="center"><i>Production-grade AI gateway — born from the Sep 3 Azure outage that killed ChatGPT, Claude & Grok at once</i></p>
+<p align="center"><i>Single-binary AI gateway in Go — born from the Sep 3 Azure outage that killed ChatGPT, Claude & Grok at once</i></p>
 
-- **Resilience:** Custom circuit breaker instantly reroutes traffic during provider outages, ensuring zero downtime for end-users
-- **Cost Engine:** Dynamically routes to the cheapest model; pricing updates are a 1-line YAML change, requiring zero redeploys
-- **ROI Proof:** "Can we use a cheaper model without losing quality?" — built a Python eval engine that answers this with real cost, latency & quality data
-- **Observability:** Dual-layer debugging — **Prometheus** for fleet-wide latency tracking, **LangFuse** to inspect exactly why a specific prompt failed
+- **Resilience:** Custom sliding-window circuit breaker reroutes in-flight traffic across OpenAI, Claude, Gemini & Groq before callers see an error
+- **Cost Engine:** Drop-in OpenAI-compatible `base_url` with a two-tier L1/L2 semantic vector cache (<3ms, zero token cost) and dynamic fastest/cheapest model routing via hot-reloadable YAML
+- **ROI Proof:** Embedded live Switchboard UI, concurrent multi-model racing, and a Python eval engine proving real cost, p95 latency & quality improvements
+- **Observability:** Dual-layer debugging — **Prometheus** for fleet-wide latency & USD saved, plus **LangFuse** and **Supabase** to trace and debug individual prompts
 
 <table>
   <tr>
