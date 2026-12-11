@@ -64,7 +64,7 @@
   <tr>
     <td width="50%" valign="top">
       <h3 align="center"><a href="https://github.com/nikhilsaxena04/notification-service">📬 Distributed Notification Broker</a></h3>
-      <p align="center"><i>=when dropping messages is not an option!</i></p>
+      <p align="center"><i>When dropping messages is not an option!</i></p>
       <ul>
         <li><b>Performance:</b> Benchmarked at <b>9,200+ req/s</b> — 552k requests in 60s, P95 latency under 30ms.</li>
         <li><b>Architecture:</b> Three-tier microservice architecture decoupled by a Redis queue.</li>
@@ -89,7 +89,7 @@
 
 <div align="center">
 
-### 📫 Find Me Around the Internet
+### 📫 Find Me Here
 
 *chronically online, mostly debugging code or my life!*
 
