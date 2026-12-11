@@ -30,7 +30,7 @@
 
 </div>
 
-<h3 align="center"><a href="https://github.com/Graphify-Labs/graphify">Graphify</a> · 156K+ ⭐ · 8M+ PyPI Downloads · YC S26</h3>
+<h3 align="center"><a href="https://github.com/Graphify-Labs/graphify">Graphify</a> · 156K+ ⭐ · 12M+ PyPI Downloads · YC S26</h3>
 <p align="center"><i>Python · Tree-sitter · ASTs · Code Intelligence</i></p>
 
 - **[PR #3461](https://github.com/Graphify-Labs/graphify/pull/3461):** Fixed [issue #3409](https://github.com/Graphify-Labs/graphify/issues/3409), where PHP route handlers were missing from the graph. Added route-aware naming by composing prefixes from nested `group()` calls, enabling queries to trace endpoints into services.
